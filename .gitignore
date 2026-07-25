@@ -1,0 +1,22 @@
+﻿# Build output
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.map
+*.list
+*.su
+*.bin
+*.hex
+
+# IDE
+.settings/
+.metadata/
+.cproject
+.project
+*.launch
+
+# OS
+Thumbs.db
+desktop.ini
